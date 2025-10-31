@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPDB MTs YASPI Pakis</title>
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background-color: #f9fafb;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    .cta {
+      display: inline-block;
+      background-color: #10b981;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .cta:hover { background-color: #059669; }
+    main {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    .intro {
+      background-color: #f1f5f9;
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .intro h2 { color: #1e3a8a; margin-bottom: 1rem; }
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    .socials a {
+      background-color: #2563eb;
+      color: white;
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+    .socials a:hover { background-color: #1e40af; }
+    .jalur {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background-color: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card h2 { color: #1e3a8a; margin-bottom: 0.8rem; }
+    .card a {
+      display: inline-block;
+      background-color: #1e3a8a;
+      color: white;
+      padding: 0.7rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .card a:hover { background-color: #0f277a; }
+
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin-top: 2rem;
+    }
+    form h2 {
+      color: #1e3a8a;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    label {
+      font-weight: 500;
+      display: block;
+      margin-top: 1rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.3rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    button {
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 1.5rem;
+      font-weight: 600;
+    }
+    button:hover { background-color: #0f277a; }
+
+    .success {
+      text-align: center;
+      background-color: #e0f2fe;
+      color: #1e3a8a;
+      padding: 3rem 1rem;
+      border-radius: 12px;
+      margin-top: 3rem;
+    }
+    .success h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+    .hidden { display: none; }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div id="mainPage">
+    <header>
+      <img src="Papan Administrasi Keuangan.png" width="500">
+      <h1>Penerimaan Peserta Didik Baru</h1>
+      <p>MTs YASPI Pakis Tahun Pelajaran 2026/2027</p>
+      <a href="#jalur" class="cta">Segera Daftar</a>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>Selamat datang di halaman Penerimaan Peserta Didik Baru</h2>
+        <p>
+          Penerimaan Peserta Didik Baru telah dibuka untuk periode Semester Ganjil 2026-2027.
+          Silakan download brosur PPDB:
+          <a href="https://1drv.ms/i/c/e6c516ec6fc49f80/EXSj-lJkaBhMqT72be_zFLEB_dMOp_ADKggeB2-DU9QA-w?e=4XD4Vs">Download Brosur</a>
+        </p>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61582801421916" target="_blank">Facebook</a>
+          <a href="https://www.instagram.com/mtsyaspi_pakis/" target="_blank">Instagram</a>
+          <a href="https://www.tiktok.com/@mtsyaspi_pakis?is_from_webapp=1&sender_device=pc/" target="_blank">Tiktok</a>
+          <a href="https://www.youtube.com/@Dimas_algembusyi/" target="_blank">Youtube</a>
+          <a href="https://wa.me/6285643210388" target="_blank">Whatsapp</a>
+        </div>
+      </section>
+
+      <section id="jalur" class="jalur">
+        <div class="card">
+          <h2>Jalur 1: Sekolah Reguler</h2>
+          <p>Bergabunglah sebagai peserta didik MTs YASPI Pakis tanpa program pondok. Fokus pada pembelajaran akademik dan kegiatan ekstrakurikuler sekolah.</p>
+          <a href="#" onclick="showForm('reguler')">Daftar Jalur Reguler</a>
+        </div>
+
+        <div class="card">
+          <h2>Jalur 2: Sekolah + Mondok</h2>
+          <p>Program terpadu bagi santri yang ingin belajar di MTs YASPI Pakis sambil mondok di Pondok Pesantren Darul Hikmah Kyai Abdan.</p>
+          <a href="#" onclick="showForm('mondok')">Daftar Jalur Mondok</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2025 MTs YASPI Pakis. Seluruh hak cipta dilindungi.
+    </footer>
+  </div>
+
+  <!-- FORM REGULER -->
+  <div id="formReguler" class="hidden">
+    <form onsubmit="return submitForm()">
+      <h2>Form Pendaftaran Jalur Reguler</h2>
+      <label>Nama Lengkap *</label>
+      <input type="text" required>
+      <label>No. HP *</label>
+      <input type="text" required>
+      <label>Jenis Kelamin *</label>
+      <select required><option>Laki-laki</option><option>Perempuan</option></select>
+      <label>Agama *</label>
+      <select required><option>Islam</option><option>Kristen</option><option>Katolik</option><option>Hindu</option><option>Buddha</option></select>
+      <label>Tempat Lahir *</label>
+      <input type="text" required>
+      <label>Tanggal Lahir *</label>
+      <input type="date" required>
+      <label>Alamat Lengkap</label>
+      <textarea></textarea>
+      <button type="submit">Kirim Pendaftaran</button>
+    </form>
+  </div>
+
+  <!-- FORM MONDOK -->
+  <div id="formMondok" class="hidden">
+    <form onsubmit="return submitForm()">
+      <h2>FORM PENDAFTARAN JALUR MONDOK</h2>
+      <label>Nama Lengkap *</label>
+      <input type="text" required>
+      <label>No. HP *</label>
+      <input type="text" required>
+      <label>Jenis Kelamin *</label>
+      <select required><option>Laki-laki</option><option>Perempuan</option></select>
+      <label>Ukuran Seragam *</label>
+      <select required><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>XXXL</option></select>
+      <label>Golongan Darah *</label>
+      <select required><option>A</option><option>B</option><option>AB</option><option>O</option></select>
+      <label>Agama *</label>
+      <input type="text" value="Islam" readonly>
+      <label>NIK / Paspor</label>
+      <input type="text">
+      <label>Tempat Lahir *</label>
+      <input type="text" required>
+      <label>Tanggal Lahir *</label>
+      <input type="date" required>
+      <label>Alamat Lengkap</label>
+      <textarea></textarea>
+      <label>Kode POS</label>
+      <input type="date" required>
+
+      <h3>Kesehatan</h3>
+      <label>Tinggi Badan *</label><input type="text">
+      <label>Berat Badan *</label><input type="text">
+      <label>Penyakit Yang Sedang Diderita</label><input type="text">
+      <label>Alergi Terhadap Makanan</label><input type="text">
+      <label>Alergi Terhadap Obat-Obatan</label><input type="text">
+      <label>Obat Yang Biasa Dikonsumsi</label><input type="text">
+      <label>Rujukan Pengobatan</label><input type="text">
+
+      <h3>Keasramaan</h3>
+      <label>Hobi</label><input type="text">
+      <label>Cita-cita</label><input type="text">
+      <label>Orang tua pernah mondok?</label><select><option>Ya</option><option>Tidak</option></select>
+      <label>Motivasi mondok</label><textarea></textarea>
+      <label>Informasi mondok dari mana</label><input type="text">
+      <label>Mondok karena</label><select><option>Keinginan sendiri</option><option>Orang tua</option></select>
+
+      <h3>Keluarga</h3>
+      <label>Nama Ayah *</label><input type="text" required>
+      <label>NIK Ayah *</label><input type="text" required>
+      <label>Pendidikan Terakhir Ayah *</label><input type="text" required>
+      <label>Pekerjaan Ayah *</label><input type="text" required>
+      <label>Pendidikan Terakhir Ayah *</label><input type="text" required>
+      <label>Penghasilan Ayah</label><select required><option>Tidak Ada</option><option>Kurang dari Rp. 500.000</option><option>Rp 500.000 - Rp 999.999</option><option>Rp 1.000.000 - Rp 1.999.999</option><option>Rp 2.000.000 - Rp 4.999.999</option><option>Rp 5.000.000 - Rp 20.999.999</option><option>Lebih dari Rp 20.000.000</option></select>
+      <label>Nama Ibu *</label><input type="text" required>
+      <label>NIK Ibu *</label><input type="text" required>
+      <label>Anak ke *</label><input type="text" required>
+      <label>No. KK *</label><input type="text" required>
+      <label>Pendidikan Terakhir Ibu *</label><input type="text" required>
+      <label>Penghasilan Ibu</label><select required><option>Tidak Ada</option><option>Kurang dari Rp. 500.000</option><option>Rp 500.000 - Rp 999.999</option><option>Rp 1.000.000 - Rp 1.999.999</option><option>Rp 2.000.000 - Rp 4.999.999</option><option>Rp 5.000.000 - Rp 20.000.000</option><option>Lebih dari Rp 20.000.000</option></select>
+
+      <!-- butuh sedikit CSS + JS, paste ke body halaman -->
+<div style="max-width:900px;margin:1.5rem auto;">
+  <div style="background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06);overflow:hidden;">
+    <button id="toggleBiaya" aria-expanded="false"
+            style="width:100%;text-align:left;padding:16px;border:0;background:linear-gradient(90deg,#f1f5f9,#ffffff);cursor:pointer;">
+      <strong style="color:#1e3a8a;font-size:16px">Biaya Pendaftaran</strong>
+      <span style="float:right;color:#6b7280" id="caret">▾</span>
+    </button>
+
+    <div id="kontenBiaya" style="padding:16px 20px;color:#333;display:none;line-height:1.6;">
+      <p>Jenis biaya yang akan dibebankan kepada peserta PPDB Online yaitu:</p>
+
+      <ol>
+        <li>
+          <strong>SPP Bulanan</strong><br>
+          SPP bulanan ini adalah biaya yang akan dibebankankepada peserta PPDB Online yang etalah dinyatakan lulus dan diterima sebagai Murid MTs YASPI Pakis. Biaya ini nanti harus dibayar setp bulannya selama murid tersebut masih mengikuti kegiatan belajar di MTs YASPI Pakis. Biaya ini sebesar <strong>Rp. 100.000</strong> untuk Madrasah dan untuk pesantren sebesar <strong>Rp. 400.000</strong>
+        </li>
+
+        <li style="margin-top:0.6rem">
+          <strong>Biaya Pendaftaran</strong><br>
+          Biaya pendaftaran ini nanti dibayarkan peserta PPDB Online setelah dinyatakan lulus oleh panitia.
+        </li>
+
+        <!-- item ke-3 bisa ditambahkan di sini -->
+      </ol>
+    </div>
+  </div>
+</div>
+
+<script>
+  // skrip kecil untuk buka/tutup card
+  (function(){
+    const btn = document.getElementById('toggleBiaya');
+    const konten = document.getElementById('kontenBiaya');
+    const caret = document.getElementById('caret');
+    btn.addEventListener('click', () => {
+      const opened = konten.style.display === 'block';
+      konten.style.display = opened ? 'none' : 'block';
+      caret.textContent = opened ? '▾' : '▴';
+      btn.setAttribute('aria-expanded', String(!opened));
+    });
+  })();
+</script>
+
+
+      <button type="submit">Kirim Pendaftaran</button>
+    </form>
+  </div>
+
+  <!-- SUCCESS PAGE -->
+  <div id="successPage" class="hidden">
+    <div class="success">
+      <h2>✅ Anda sudah diterima!</h2>
+      <p>Selamat bergabung di MTs YASPI Pakis.<br>Informasi lebih lanjut akan dikirim melalui kontak yang Anda isi.</p>
+      <button onclick="goHome()">Kembali ke Beranda</button>
+    </div>
+  </div>
+
+  <script>
+    function showForm(type) {
+      document.getElementById("mainPage").classList.add("hidden");
+      if (type === "reguler") {
+        document.getElementById("formReguler").classList.remove("hidden");
+      } else {
+        document.getElementById("formMondok").classList.remove("hidden");
+      }
+    }
+
+    function submitForm() {
+      document.getElementById("formReguler").classList.add("hidden");
+      document.getElementById("formMondok").classList.add("hidden");
+      document.getElementById("successPage").classList.remove("hidden");
+      return false;
+    }
+
+    function goHome() {
+      document.getElementById("successPage").classList.add("hidden");
+      document.getElementById("mainPage").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
